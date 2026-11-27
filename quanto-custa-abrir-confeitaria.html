@@ -31,7 +31,7 @@
 <script>
 window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}
 gtag('js',new Date());gtag('config','G-B4JWHRZ653');
-document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href*="wa.me"]');if(!a)return;gtag('event','click_whatsapp',{page_path:location.pathname,link_text:(a.textContent||'').trim().slice(0,60)});});
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href*="wa.me"],a[href*="forms.gle"]');if(!a)return;var n=a.href.indexOf('forms.gle')>-1?'click_formulario':'click_whatsapp';gtag('event',n,{page_path:location.pathname,link_text:(a.textContent||'').trim().slice(0,60)});});
 </script>
 </head>
 <body>
@@ -238,7 +238,8 @@ document.addEventListener('click',function(e){var a=e.target.closest&&e.target.c
 
       <section class="wa-box">
         <h2>Quer que eu monte seu fluxo de caixa em Excel?</h2>
-        <p>Planilha pronta e personalizada para o seu negócio, com as entradas, saídas e o saldo de cada mês. Chame no WhatsApp e conte o que você vende.</p>
+        <p>Planilha pronta e personalizada para o seu negócio, com as entradas, saídas e o saldo de cada mês. Preencha um formulário rápido (cerca de 5 minutos) e receba o valor e o prazo em até 24 horas, ou chame direto no WhatsApp.</p>
+        <a class="btn" href="https://forms.gle/8HHbikXkunYbVGfb9" target="_blank" rel="noopener">Pedir orçamento →</a>
         <a class="btn wa" href="https://wa.me/5532988156283?text=Oi%21%20Vi%20o%20Meu%20Primeiro%20Neg%C3%B3cio%20e%20quero%20um%20fluxo%20de%20caixa%20em%20Excel%20para%20o%20meu%20neg%C3%B3cio." target="_blank" rel="noopener">Falar no WhatsApp →</a>
       </section>
 

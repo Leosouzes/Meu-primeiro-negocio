@@ -483,3 +483,5 @@ a { color: var(--green); }
 .wa-box h2 { margin: 0 0 8px; font-size: 1.4rem; justify-content: center; }
 .wa-box p { margin: 0 0 18px; color: var(--muted); }
 .footer .wa-link { font-weight: 700; }
+
+.wa-box .btn { margin: 4px; }

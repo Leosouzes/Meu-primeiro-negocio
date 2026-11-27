@@ -135,14 +135,14 @@ h2{font-size:1.9rem;line-height:1.15}
 .lead .ok-box{display:flex;gap:12px;align-items:flex-start}.lead .ok-box i{flex:none;width:42px;height:42px;border-radius:50%;background:var(--green);color:var(--onp);display:grid;place-items:center;font-style:normal;font-size:1.3rem}
 .lead .hp{position:absolute;left:-9999px;opacity:0}
 @media(max-width:600px){.lead form{grid-template-columns:1fr}}
-.wa-cta{background:linear-gradient(135deg,var(--soft),var(--card));border:2px solid var(--green);border-radius:20px;padding:20px;margin:14px 0;box-shadow:var(--sh);text-align:center}.wa-cta h3{margin:0 0 6px;font-size:1.2rem}.wa-cta p{margin:0 0 14px;color:var(--muted)}.wa-cta .wab,.wab{display:inline-block;text-decoration:none;background:#1fa855;color:#fff;font-weight:700;border-radius:99px;padding:12px 26px;transition:.2s}.wa-cta .wab:hover,.wab:hover{background:#178a45;transform:translateY(-1px)}.wa-lnk{color:var(--green);font-weight:700}
+.wa-cta{background:linear-gradient(135deg,var(--soft),var(--card));border:2px solid var(--green);border-radius:20px;padding:20px;margin:14px 0;box-shadow:var(--sh);text-align:center}.wa-cta h3{margin:0 0 6px;font-size:1.2rem}.wa-cta p{margin:0 0 14px;color:var(--muted)}.wa-cta .wab,.wab{display:inline-block;text-decoration:none;background:#1fa855;color:#fff;font-weight:700;border-radius:99px;padding:12px 26px;transition:.2s}.wa-cta .wab:hover,.wab:hover{background:#178a45;transform:translateY(-1px)}.wa-lnk{color:var(--green);font-weight:700}.wa-cta .wab{margin:4px}.wab.fm{background:var(--green)}.wab.fm:hover{filter:brightness(.92)}
 @media print{header,#hero,#app,footer,.skip,.gbtn,.gm,.wa-cta{display:none!important}.ps{display:block!important;color:#000;background:#fff;padding:20px}.ps td{border-bottom:1px solid #ccc}body{background:#fff}}
 </style>
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-B4JWHRZ653"></script>
 <script>
 window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}
 gtag('js',new Date());gtag('config','G-B4JWHRZ653');
-document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href*="wa.me"]');if(!a)return;gtag('event','click_whatsapp',{page_path:location.pathname,link_text:(a.textContent||'').trim().slice(0,60)});});
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href*="wa.me"],a[href*="forms.gle"]');if(!a)return;var n=a.href.indexOf('forms.gle')>-1?'click_formulario':'click_whatsapp';gtag('event',n,{page_path:location.pathname,link_text:(a.textContent||'').trim().slice(0,60)});});
 </script>
 </head>
 <body>
@@ -365,7 +365,7 @@ function bindLead(){const f=$('lf');if(!f)return;
 const WA_NUM='5532988156283';
 function waCTA(){const r=calc(S);
  const msg=`Oi! Usei o Meu Primeiro Negócio e quero um fluxo de caixa em Excel para o meu negócio.\n\nTipo de negócio: ${P[S.type].n}\nInvestimento inicial: ${brl.format(S.inv)}\nCustos fixos por mês: ${brl.format(r.fixed)}\nLucro mensal estimado: ${brl.format(r.profit)}`;
- return `<div class="wa-cta"><h3>Quer que eu monte o fluxo de caixa do seu negócio em Excel?</h3><p>Planilha pronta, com entradas, saídas e saldo de cada mês. Seus números já vão na mensagem.</p><a class="wab" href="https://wa.me/${WA_NUM}?text=${encodeURIComponent(msg)}" target="_blank" rel="noopener">Falar no WhatsApp →</a></div>`}
+ return `<div class="wa-cta"><h3>Quer que eu monte o fluxo de caixa do seu negócio em Excel?</h3><p>Planilha pronta, com entradas, saídas e saldo de cada mês. Preencha um formulário rápido (cerca de 5 minutos) e receba o valor e o prazo em até 24 horas, ou chame direto no WhatsApp.</p><a class="wab fm" href="https://forms.gle/8HHbikXkunYbVGfb9" target="_blank" rel="noopener">Pedir orçamento →</a><a class="wab" href="https://wa.me/${WA_NUM}?text=${encodeURIComponent(msg)}" target="_blank" rel="noopener">Falar no WhatsApp</a></div>`}
 const views=[
  {html:()=>`<h2>Que tipo de negócio você vai abrir?</h2><p class="lead">Escolha o mais parecido. Já carregamos um exemplo para você ver tudo funcionando — depois é só trocar pelos seus números.</p>
   <div class="types">${Object.entries(P).map(([k,p])=>`<button class="type ${S.type===k?'on':''}" data-t="${k}"><span class="e">${ico(k)}</span><b>${p.n}</b><span>${p.ex}</span></button>`).join('')}</div>`,
