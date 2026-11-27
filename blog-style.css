@@ -467,3 +467,19 @@ a { color: var(--green); }
   .article th, .article td { padding: 10px 12px; }
 }
 .post-card + .section-head { margin-top: 44px; }
+
+
+/* ---------- Contato / WhatsApp ---------- */
+.btn.wa, .nav a.wa { background: #1fa855; color: #fff; }
+.btn.wa:hover, .nav a.wa:hover { background: #178a45; }
+.wa-box {
+  background: var(--tint);
+  border: 2px solid var(--green);
+  border-radius: var(--radius);
+  padding: 28px 26px;
+  margin: 36px 0;
+  text-align: center;
+}
+.wa-box h2 { margin: 0 0 8px; font-size: 1.4rem; justify-content: center; }
+.wa-box p { margin: 0 0 18px; color: var(--muted); }
+.footer .wa-link { font-weight: 700; }
